@@ -1,0 +1,21 @@
+[
+  {"path":"~/.claude/settings.json","scope":"User Global","scope_ru":"Глобальный пользователь","desc_ru":"Пользовательские настройки для всех проектов","desc_en":"User settings for all projects"},
+  {"path":"~/.claude/keybindings.json","scope":"User Global","scope_ru":"Глобальный пользователь","desc_ru":"Кастомные горячие клавиши","desc_en":"Custom keyboard shortcuts"},
+  {"path":"~/.claude/CLAUDE.md","scope":"User Global","scope_ru":"Глобальный пользователь","desc_ru":"Личные инструкции Claude для всех проектов","desc_en":"Personal Claude instructions for all projects"},
+  {"path":"~/.claude/commands/","scope":"User Global","scope_ru":"Глобальный пользователь","desc_ru":"Личные slash-команды","desc_en":"Personal slash commands"},
+  {"path":"~/.claude/agents/","scope":"User Global","scope_ru":"Глобальный пользователь","desc_ru":"Определения личных субагентов","desc_en":"Personal subagent definitions"},
+  {"path":"~/.claude/skills/","scope":"User Global","scope_ru":"Глобальный пользователь","desc_ru":"Личные skills","desc_en":"Personal skills"},
+  {"path":"~/.claude.json","scope":"Runtime","scope_ru":"Runtime","desc_ru":"OAuth-токены, MCP-конфигурация, runtime state","desc_en":"OAuth tokens, MCP configuration, runtime state"},
+  {"path":".claude/settings.json","scope":"Project Shared","scope_ru":"Проект (общий)","desc_ru":"Командные настройки (коммитить в git)","desc_en":"Team settings (commit to git)"},
+  {"path":".claude/settings.local.json","scope":"Project Local","scope_ru":"Проект (локальный)","desc_ru":"Личные настройки проекта (добавить в .gitignore)","desc_en":"Personal project settings (add to .gitignore)"},
+  {"path":".claude/CLAUDE.md","scope":"Project","scope_ru":"Проект","desc_ru":"Инструкции Claude для проекта","desc_en":"Claude instructions for the project"},
+  {"path":".claude/commands/","scope":"Project","scope_ru":"Проект","desc_ru":"Командные slash-команды","desc_en":"Team slash commands"},
+  {"path":".claude/agents/","scope":"Project","scope_ru":"Проект","desc_ru":"Определения субагентов проекта","desc_en":"Project subagent definitions"},
+  {"path":".claude/skills/","scope":"Project","scope_ru":"Проект","desc_ru":"Skills проекта","desc_en":"Project skills"},
+  {"path":".claude/plans/","scope":"Project","scope_ru":"Проект","desc_ru":"Выходные файлы plan-режима","desc_en":"Plan mode output files"},
+  {"path":".claude/memory/","scope":"Project","scope_ru":"Проект","desc_ru":"Auto-memory файлы","desc_en":"Auto-memory files"},
+  {"path":".claude/hooks/","scope":"Project","scope_ru":"Проект","desc_ru":"Shell-скрипты для хуков","desc_en":"Shell scripts for hooks"},
+  {"path":".mcp.json","scope":"Project","scope_ru":"Проект","desc_ru":"Конфигурация MCP-серверов проекта (team)","desc_en":"Project MCP server configuration (team)"},
+  {"path":"CLAUDE.md","scope":"Project Root","scope_ru":"Корень проекта","desc_ru":"Инструкции Claude (альтернатива .claude/CLAUDE.md)","desc_en":"Claude instructions (alternative to .claude/CLAUDE.md)"},
+  {"path":".claude/rules/*.md","scope":"Project","scope_ru":"Проект","desc_ru":"Модульные командные правила для CLAUDE.md","desc_en":"Modular team rules for CLAUDE.md"}
+]

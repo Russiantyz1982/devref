@@ -1,0 +1,38 @@
+[
+  {
+    "id": "claude-opus-4.7",
+    "alias": "opus",
+    "color": "purple",
+    "isNew": true,
+    "inputPrice": "$5.00",
+    "outputPrice": "$25.00",
+    "context": "1M токенов",
+    "context_en": "1M tokens",
+    "useCase_ru": "Сложный рефакторинг, архитектура, security-анализ, агентные циклы",
+    "useCase_en": "Complex refactoring, architecture, security analysis, agent loops"
+  },
+  {
+    "id": "claude-sonnet-4.6",
+    "alias": "sonnet",
+    "color": "blue",
+    "isNew": false,
+    "inputPrice": "$3.00",
+    "outputPrice": "$15.00",
+    "context": "1M токенов",
+    "context_en": "1M tokens",
+    "useCase_ru": "Ежедневная разработка, cost-sensitive задачи, дефолт для Pro",
+    "useCase_en": "Daily development, cost-sensitive tasks, default for Pro"
+  },
+  {
+    "id": "claude-haiku-4.5",
+    "alias": "haiku",
+    "color": "green",
+    "isNew": false,
+    "inputPrice": "$1.00",
+    "outputPrice": "$5.00",
+    "context": "200K токенов",
+    "context_en": "200K tokens",
+    "useCase_ru": "Исследование кода, простые задачи, Explore-субагент",
+    "useCase_en": "Code exploration, simple tasks, Explore subagent"
+  }
+]

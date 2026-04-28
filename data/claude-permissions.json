@@ -1,0 +1,68 @@
+[
+  {
+    "id": "default",
+    "name": "default",
+    "color": "blue",
+    "shortcut": "Shift+Tab (1)",
+    "desc_ru": "Запрашивает разрешение при первом использовании каждого инструмента. Основной режим для обычной разработки.",
+    "desc_en": "Requests permission on first use of each tool. Main mode for regular development.",
+    "uses_ru": ["Обычная разработка", "Ознакомление с проектом"],
+    "uses_en": ["Regular development", "Project familiarization"],
+    "cmd": "claude (default)"
+  },
+  {
+    "id": "accept",
+    "name": "acceptEdits",
+    "color": "green",
+    "shortcut": "Shift+Tab (2)",
+    "desc_ru": "Авто-одобряет редактирование файлов, запрашивает разрешение для bash. Ускоряет работу в доверенных проектах.",
+    "desc_en": "Auto-approves file edits, prompts for bash. Speeds up work in trusted projects.",
+    "uses_ru": ["Доверенные проекты", "Активная разработка"],
+    "uses_en": ["Trusted projects", "Active development"],
+    "cmd": "claude --permission-mode acceptEdits"
+  },
+  {
+    "id": "auto",
+    "name": "auto",
+    "color": "purple",
+    "shortcut": "Shift+Tab (3)",
+    "desc_ru": "Classifier (Sonnet 4.6) анализирует каждое действие. Рекомендованная замена dangerously-skip-permissions. Circuit breaker: 3 блока подряд → переход в ручной режим.",
+    "desc_en": "Classifier (Sonnet 4.6) analyzes each action. Recommended replacement for dangerously-skip-permissions. Circuit breaker: 3 blocks in a row → manual mode.",
+    "uses_ru": ["Автономная работа", "Агентные циклы"],
+    "uses_en": ["Autonomous work", "Agent loops"],
+    "cmd": "claude --permission-mode auto"
+  },
+  {
+    "id": "plan",
+    "name": "plan",
+    "color": "yellow",
+    "shortcut": "Shift+Tab (4)",
+    "desc_ru": "Только чтение — никаких изменений файлов или выполнения кода. Идеален для анализа и планирования.",
+    "desc_en": "Read-only — no file changes or code execution. Ideal for analysis and planning.",
+    "uses_ru": ["Анализ кода", "Архитектурное планирование"],
+    "uses_en": ["Code analysis", "Architectural planning"],
+    "cmd": "claude --permission-mode plan"
+  },
+  {
+    "id": "bypass",
+    "name": "bypassPermissions",
+    "color": "red",
+    "shortcut": "–",
+    "desc_ru": "Пропускает все запросы разрешений. Только для CI/CD и скриптов. НИКОГДА в интерактивном режиме с непроверенным кодом.",
+    "desc_en": "Skips all permission prompts. Only for CI/CD and scripts. NEVER in interactive mode with untrusted code.",
+    "uses_ru": ["CI/CD автоматизация", "Скрипты без надзора"],
+    "uses_en": ["CI/CD automation", "Unattended scripts"],
+    "cmd": "claude --dangerously-skip-permissions"
+  },
+  {
+    "id": "dontask",
+    "name": "dontAsk",
+    "color": "orange",
+    "shortcut": "–",
+    "desc_ru": "Расширенный bypass с дополнительными настройками. Используется для специфических корпоративных конфигураций.",
+    "desc_en": "Extended bypass with additional settings. Used for specific enterprise configurations.",
+    "uses_ru": ["Enterprise-конфигурации", "Управляемые окружения"],
+    "uses_en": ["Enterprise configurations", "Managed environments"],
+    "cmd": "claude --permission-mode dontAsk"
+  }
+]

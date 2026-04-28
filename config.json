@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "repo": "https://github.com/<user>/claude-n8n-vscode-reference",
+  "donate": {
+    "enabled": true,
+    "networks": [
+      {
+        "id": "usdt-trc20",
+        "coin": "USDT",
+        "network": "TRC20",
+        "networkLabel": "Tron (TRC20)",
+        "address": "TEfgYHiEX2n4gvUZXLuEGiqAx88SYneXVT",
+        "memo": null,
+        "qr": true,
+        "explorer": "https://tronscan.org/#/address/TEfgYHiEX2n4gvUZXLuEGiqAx88SYneXVT",
+        "warning_ru": "Отправляйте только USDT в сети TRC20. Средства в другой сети (ERC20, BEP20, TON) будут потеряны безвозвратно.",
+        "warning_en": "Send only USDT on the TRC20 network. Funds sent on another network (ERC20, BEP20, TON) will be lost permanently."
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+name: Content Update
+description: Suggest missing or outdated content
+labels: [content]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Section
+      placeholder: "Claude Code / VS Code / n8n"
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: What should be added or corrected?
+    validations:
+      required: true
